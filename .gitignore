@@ -16,6 +16,7 @@ captures/
 *.aab
 *.apk
 output-metadata.json
+node_modules/*
 
 # IntelliJ
 *.iml
@@ -33,3 +34,4 @@ google-services.json
 
 # Android Profiling
 *.hprof
+

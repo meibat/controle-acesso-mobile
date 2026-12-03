@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="880" viewBox="0 0 420 880" role="img" aria-labelledby="title desc">
+  <title id="title">Prévia da tela 2: Usuários</title>
+  <desc id="desc">Tela de listagem de usuários em tema escuro, com barra superior, ação para adicionar e três usuários de exemplo.</desc>
+  <rect width="420" height="880" fill="#171717"/>
+  <rect x="22" y="18" width="376" height="844" rx="30" fill="#000000"/>
+  <rect x="34" y="30" width="352" height="820" rx="20" fill="#303030"/>
+  <path d="M54 30h312a20 20 0 0 1 20 20v22H34V50a20 20 0 0 1 20-20z" fill="#303030"/>
+  <text x="54" y="57" fill="#ffffff" font-family="Arial,sans-serif" font-size="13" font-weight="600">9:41</text>
+  <g fill="#ffffff" transform="translate(309 43)">
+    <path d="M0 10h4V6H0zm6 0h4V3H6zm6 0h4V0h-4z"/>
+    <path d="M26 2a12 12 0 0 1 14 0l-7 9z"/>
+    <rect x="44" y="2" width="17" height="9" rx="2" fill="none" stroke="#fff" stroke-width="1.5"/><rect x="61" y="5" width="2" height="3" rx="1"/><rect x="46" y="4" width="11" height="5" rx="1"/>
+  </g>
+  <rect x="34" y="72" width="352" height="64" fill="#32393b"/>
+  <text x="57" y="111" fill="#ffffff" font-family="Arial,sans-serif" font-size="20" font-weight="700">Usuários</text>
+  <g transform="translate(340 91)" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round">
+    <circle cx="-3" cy="-5" r="5"/><path d="M-13 11c0-6 4-9 10-9 3 0 5 1 7 3"/><path d="M9 2v12m-6-6h12"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <text x="58" y="174" fill="#ffffff" font-size="16">Ana Souza</text>
+    <text x="58" y="196" fill="#bdbdbd" font-size="12">ana.souza</text>
+    <path d="M58 218h304" stroke="#555555" stroke-width="1"/>
+    <text x="58" y="256" fill="#ffffff" font-size="16">Bruno Lima</text>
+    <text x="58" y="278" fill="#bdbdbd" font-size="12">brunolima</text>
+    <path d="M58 300h304" stroke="#555555" stroke-width="1"/>
+    <text x="58" y="338" fill="#ffffff" font-size="16">Carla Reis</text>
+    <text x="58" y="360" fill="#bdbdbd" font-size="12">carlareis</text>
+  </g>
+  <g fill="#bdbdbd"><path d="m356 180 6 6-6 6-2-2 4-4-4-4z"/><path d="m356 262 6 6-6 6-2-2 4-4-4-4z"/><path d="m356 344 6 6-6 6-2-2 4-4-4-4z"/></g>
+  <rect x="34" y="809" width="352" height="41" rx="0 0 20 20" fill="#000000"/>
+  <path d="M115 830l7-7 7 7z" fill="#aaaaaa"/>
+  <circle cx="210" cy="830" r="6" fill="none" stroke="#aaaaaa" stroke-width="2"/>
+  <rect x="290" y="824" width="12" height="12" rx="1" fill="#aaaaaa"/>
+</svg>
